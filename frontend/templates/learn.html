@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Learn - Russian Vocabulary</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; text-align: center; }
+        .word { font-size: 2em; margin: 20px 0; }
+        .answers { display: flex; flex-direction: column; gap: 10px; margin: 20px 0; }
+        .answer-btn { padding: 15px; font-size: 1.2em; border: 2px solid #007bff; background: white; border-radius: 5px; cursor: pointer; }
+        .answer-btn:hover { background: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <h1>🧠 Learning Session</h1>
+
+    <div class="word">{{ russian }}</div>
+
+    <form method="post" action="/answer" class="answers">
+        <input type="hidden" name="deck_id" value="{{ deck_id }}">
+        <input type="hidden" name="word_id" value="{{ word_id }}">
+        <input type="hidden" name="correct_answer" value="{{ answers[0] }}">
+
+        {% for answer in answers %}
+        <button type="submit" name="answer" value="{{ answer }}" class="answer-btn">{{ answer }}</button>
+        {% endfor %}
+    </form>
+
+    <p><a href="/decks">Choose Different Deck</a></p>
+</body>
+</html>

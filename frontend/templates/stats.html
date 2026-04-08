@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stats - Russian Vocabulary</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; }
+        .stat { background: #f8f9fa; padding: 15px; margin: 10px 0; border-radius: 5px; }
+        .button { background: #007bff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; display: inline-block; margin: 10px; }
+    </style>
+</head>
+<body>
+    <h1>📊 Your Learning Stats</h1>
+
+    <div class="stat">
+        <h3>Total Words Learned: {{ total_learned }}</h3>
+    </div>
+
+    <div class="stat">
+        <h3>Mastered Words: {{ mastered }}</h3>
+        <p>Words with mastery level 5 or higher</p>
+    </div>
+
+    <a href="/" class="button">Home</a>
+    <a href="/decks" class="button">Continue Learning</a>
+</body>
+</html>

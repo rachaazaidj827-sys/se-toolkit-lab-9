@@ -1,0 +1,8 @@
+aiogram
+aiosqlite
+python-dotenv
+sqlalchemy
+fastapi
+uvicorn
+jinja2
+python-multipart

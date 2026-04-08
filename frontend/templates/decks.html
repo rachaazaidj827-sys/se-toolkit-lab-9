@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Decks - Russian Vocabulary Learning</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .deck { border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 5px; }
+        .button { background: #28a745; color: white; padding: 8px 16px; text-decoration: none; border-radius: 3px; }
+        .button:hover { background: #218838; }
+        .disabled { background: #6c757d; cursor: not-allowed; }
+    </style>
+</head>
+<body>
+    <h1>📚 Available Decks</h1>
+    <a href="/" style="text-decoration: none; color: #007bff;">← Back to Home</a>
+
+    {% for deck, count in decks %}
+    <div class="deck">
+        <h3>{{ deck.name }}</h3>
+        <p>{{ count }} words</p>
+        {% if count >= 4 %}
+        <form method="post" action="/start_session" style="display: inline;">
+            <input type="hidden" name="deck_id" value="{{ deck.id }}">
+            <button type="submit" class="button">Start Learning</button>
+        </form>
+        {% else %}
+        <span class="button disabled">Need at least 4 words</span>
+        {% endif %}
+    </div>
+    {% endfor %}
+</body>
+</html>

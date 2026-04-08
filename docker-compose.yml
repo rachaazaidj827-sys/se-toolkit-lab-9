@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./vocabulary_bot.db:/app/vocabulary_bot.db
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:///vocabulary_bot.db
+    restart: unless-stopped
