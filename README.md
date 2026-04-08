@@ -76,18 +76,6 @@ The application will be available at http://10.93.26.123:8000
 
 ## Hackathon Submission
 
-### Task 1: Quiz
-Answers provided in `quiz_answers.md`
-
-### Task 2: Project Idea
-Russian vocabulary learning web application with spaced repetition.
-
-### Task 3: Version 1
-Core learning functionality with web interface.
-
-### Task 4: Version 2 + Deployment
-Enhanced features with Docker containerization and production deployment.
-
 ### Task 5: Presentation
 - **Slides:** `presentation.html` (print to PDF for 5 slides)
 - **Demo Video:** 2-minute recorded demonstration
